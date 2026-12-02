@@ -14,6 +14,7 @@
   <a href="https://github.com/eroun-dsyoon/fs-ocr-excel-release/releases/download/v1.0.1/fs-ocr-samples-startups.zip"><img src="https://raw.githubusercontent.com/eroun-dsyoon/fs-ocr-excel-release/main/docs/images/button-samples-startup.png" width="400" alt="시험용 스캔 PDF 스타트업 11종"></a>
 </p>
 
+- **설치 중 "Windows의 PC 보호" 창이 표시되면 [추가 정보] → [실행]을 클릭합니다.** 자세한 방법은 아래 1. 설치를 참고하십시오.
 - 요구 사항: Windows 10·11 (64비트). 설치 파일 크기는 약 84MB입니다. 관리자 권한은 필요하지 않습니다.
 - 시험용 PDF가 없으면 위의 시험용 스캔 PDF 묶음(ZIP)을 내려받아 사용하십시오. 압축을 해제한 뒤 PDF 파일을 등록합니다.
 
@@ -21,12 +22,22 @@
 
 ## 1. 설치
 
-1. 위의 녹색 **Windows용 설치 파일 다운로드** 버튼을 선택합니다.
+1. 위의 녹색 **Windows용 설치 파일 다운로드** 버튼을 클릭합니다.
 2. 내려받은 `FsOcrExcel-Setup-1.0.1.exe`를 실행합니다.
-3. "Windows의 PC 보호" 창이 표시되면 **추가 정보**를 선택하고 **실행**을 선택합니다.
-   이 창은 코드 서명 인증서가 없는 프로그램에 표시되는 경고입니다.
-4. 설치 마법사에서 **다음**을 선택하고, 마지막 화면에서 **마침**을 선택합니다.
-5. 바탕 화면 또는 시작 메뉴의 **재무제표 OCR 엑셀 변환기**를 실행합니다.
+   Edge 브라우저가 "일반적으로 다운로드되지 않습니다"라고 표시하면 파일 옆 **…** 메뉴에서 **유지**를 클릭하고, 이어서 **그래도 계속**을 클릭합니다.
+3. 파란색 **"Windows의 PC 보호"** 창이 표시되면 아래 4~5단계를 따릅니다. 창이 표시되지 않으면 6단계로 이동합니다.
+4. 창 안의 **추가 정보** 글자(밑줄 링크)를 클릭합니다. 이 창에는 처음에 "실행 안 함" 버튼만 표시됩니다.
+
+   ![① 추가 정보 클릭](https://raw.githubusercontent.com/eroun-dsyoon/fs-ocr-excel-release/main/docs/images/smartscreen_1.png)
+
+5. 새로 표시된 **실행** 버튼을 클릭합니다. **실행 안 함**을 클릭하면 설치가 중단됩니다.
+
+   ![② 실행 클릭](https://raw.githubusercontent.com/eroun-dsyoon/fs-ocr-excel-release/main/docs/images/smartscreen_2.png)
+
+   > 이 경고는 Microsoft Defender SmartScreen이 코드 서명 인증서가 없는 프로그램에 표시합니다. 위 그림은 안내용 예시이며, 실제 창의 모양은 Windows 버전에 따라 조금 다릅니다.
+
+6. 설치 마법사에서 **다음**을 클릭하고, 마지막 화면에서 **마침**을 클릭합니다.
+7. 바탕 화면 또는 시작 메뉴의 **재무제표 OCR 엑셀 변환기**를 실행합니다.
 
 ## 2. 사용 방법
 
